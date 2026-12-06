@@ -1,6 +1,6 @@
 package funkin.backend.utils.native;
 
-#if linux
+#if (linux || android)
 @:cppFileCode("#include <stdio.h>\n#include <time.h>")
 @:dox(hide)
 final class Linux {
